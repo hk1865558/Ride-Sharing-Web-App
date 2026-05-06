@@ -1,0 +1,58 @@
+﻿@model RideSharingApp.Models.AddVehicleViewModel
+@{
+    Layout = "~/Views/Shared/_Layout.cshtml";
+    ViewData["Title"] = "Add Vehicle";
+}
+
+<div class="row justify-content-center">
+    <div class="col-md-6">
+        <div class="card shadow-sm border-0 rounded-4">
+            <div class="card-header bg-primary text-white rounded-4 rounded-bottom-0">
+                <h4 class="mb-0 fw-bold"><i class="fas fa-car-side me-2"></i>Add Your Vehicle</h4>
+            </div>
+            <div class="card-body p-4">
+                <form asp-action="AddVehicle" method="post">
+                    @Html.AntiForgeryToken()
+
+                    <div asp-validation-summary="ModelOnly" class="alert alert-danger"></div>
+
+                    <div class="mb-3">
+                        <label asp-for="CarModel" class="form-label fw-semibold"><i class="fas fa-car me-1"></i> Car Model</label>
+                        <input asp-for="CarModel" class="form-control" placeholder="e.g., Toyota Camry" />
+                        <span asp-validation-for="CarModel" class="text-danger small"></span>
+                    </div>
+
+                    <div class="mb-3">
+                        <label asp-for="CarNumber" class="form-label fw-semibold"><i class="fas fa-id-card me-1"></i> Car Number</label>
+                        <input asp-for="CarNumber" class="form-control" placeholder="e.g., ABC-1234" />
+                        <span asp-validation-for="CarNumber" class="text-danger small"></span>
+                    </div>
+
+                    <div class="mb-3">
+                        <label asp-for="CarColor" class="form-label fw-semibold"><i class="fas fa-palette me-1"></i> Car Color</label>
+                        <input asp-for="CarColor" class="form-control" placeholder="e.g., White, Black" />
+                    </div>
+
+                    <div class="mb-4">
+                        <label asp-for="TotalSeats" class="form-label fw-semibold"><i class="fas fa-chair me-1"></i> Total Seats</label>
+                        <input asp-for="TotalSeats" type="number" min="1" max="8" class="form-control" />
+                        <span asp-validation-for="TotalSeats" class="text-danger small"></span>
+                    </div>
+
+                    <div class="d-grid gap-2">
+                        <button type="submit" class="btn btn-primary btn-lg py-2 fw-semibold">
+                            <i class="fas fa-save me-2"></i> Add Vehicle
+                        </button>
+                        <a href="/Driver/Dashboard" class="btn btn-outline-secondary">
+                            <i class="fas fa-arrow-left me-2"></i> Back to Dashboard
+                        </a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-validate/1.19.5/jquery.validate.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-validation-unobtrusive/3.2.12/jquery.validate.unobtrusive.min.js"></script>

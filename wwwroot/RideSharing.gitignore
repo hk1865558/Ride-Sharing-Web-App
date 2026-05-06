@@ -1,0 +1,45 @@
+# Build outputs
+bin/
+obj/
+Debug/
+Release/
+
+# Visual Studio
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Entity Framework
+Migrations/
+
+# Node modules
+node_modules/
+
+# Logs
+*.log
+logs/
+
+# Published files
+publish/
+
+# Connection strings (IMPORTANT)
+appsettings.Development.json
+appsettings.Production.json
+
+# User-specific files
+*.dbmdl
+*.dbproj.schemaview
+
+# Backup files
+*.bak
+*.tmp
+
+# Windows image file caches
+Thumbs.db
+ehthumbs.db
+
+# IDE
+.idea/

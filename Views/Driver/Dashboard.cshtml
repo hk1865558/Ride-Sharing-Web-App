@@ -1,0 +1,390 @@
+﻿@model RideSharingApp.Models.DriverDashboardViewModel
+@{
+    Layout = "~/Views/Shared/_Layout.cshtml";
+    ViewData["Title"] = "Driver Dashboard";
+}
+
+<div class="row g-3 mb-4">
+    <div class="col-md-3">
+        <div class="card text-center shadow-sm">
+            <div class="card-body">
+                <h3 class="text-success fw-bold mb-0">Rs. @Model.TotalEarnings.ToString("N0")</h3>
+                <p class="text-muted mb-0">Total Earnings</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card text-center shadow-sm">
+            <div class="card-body">
+                <h3 class="text-primary fw-bold mb-0">@Model.TodayRides.Count</h3>
+                <p class="text-muted mb-0">Today's Rides</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card text-center shadow-sm">
+            <div class="card-body">
+                <h3 class="text-primary fw-bold mb-0">@Model.UpcomingScheduledRides.Count</h3>
+                <p class="text-muted mb-0">Upcoming Rides</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card text-center shadow-sm">
+            <div class="card-body">
+                <h3 class="text-warning fw-bold mb-0">@Model.ActiveBookings.Count</h3>
+                <p class="text-muted mb-0">Active Bookings</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+@if (Model.Vehicle == null)
+{
+    <div class="card text-center shadow-sm mb-4">
+        <div class="card-body">
+            <i class="fas fa-car-side fa-3x text-warning mb-3"></i>
+            <h5 class="text-warning">No Vehicle Added</h5>
+            <p class="text-muted">Please add your vehicle details to start accepting rides.</p>
+            <a href="/Driver/AddVehicle" class="btn btn-primary"><i class="fas fa-plus me-2"></i>Add Vehicle</a>
+        </div>
+    </div>
+}
+else
+{
+    <div class="card shadow-sm mb-4">
+        <div class="card-body">
+            <h5 class="text-primary fw-bold"><i class="fas fa-car me-2"></i>Your Vehicle</h5>
+            <div class="bg-light p-3 rounded">
+                <p><strong>@Model.Vehicle.CarModel</strong> - @Model.Vehicle.CarNumber</p>
+                <p class="mb-0 text-muted">Color: @Model.Vehicle.CarColor | Seats: @Model.Vehicle.TotalSeats</p>
+            </div>
+        </div>
+    </div>
+}
+
+<!-- Top 10 Famous Routes -->
+<!-- Top 10 Famous Routes -->
+<div class="card shadow-sm mb-4">
+    <div class="card-body">
+        <h5 class="text-primary fw-bold mb-3">
+            <i class="fas fa-fire me-2"></i>Top 10 Famous Routes of Rawalpindi
+        </h5>
+        <p class="text-muted small mb-4">
+            <i class="fas fa-info-circle me-1"></i> Click on any route to automatically schedule a ride!
+        </p>
+        <div class="row" id="routesList"></div>
+    </div>
+</div>
+
+<!-- Notifications Section -->
+<div class="card shadow-sm mb-4">
+    <div class="card-body">
+        <div class="d-flex justify-content-between align-items-center mb-3">
+            <h5 class="text-primary fw-bold mb-0">
+                <i class="fas fa-bell me-2"></i>Notifications
+                <span id="notificationBadge" class="badge bg-danger rounded-pill ms-2" style="display: none;">0</span>
+            </h5>
+            <div>
+                <div class="form-check form-check-inline">
+                    <input type="checkbox" class="form-check-input" id="selectAllCheckbox">
+                    <label class="form-check-label" for="selectAllCheckbox">Select All</label>
+                </div>
+                <button class="btn btn-danger btn-sm" id="clearNotificationsBtn">
+                    <i class="fas fa-trash-alt me-1"></i> Clear
+                </button>
+            </div>
+        </div>
+        <div id="notificationsList" style="max-height: 400px; overflow-y: auto;"></div>
+    </div>
+</div>
+
+<!-- Active Bookings Section -->
+<!-- Active Bookings Section -->
+@if (Model.ActiveBookings != null && Model.ActiveBookings.Any())
+{
+    <div class="card shadow-sm mb-4">
+        <div class="card-body">
+            <h5 class="text-primary fw-bold mb-3"><i class="fas fa-qrcode me-2"></i>Active Bookings</h5>
+            <div class="table-responsive">
+                <table class="table table-hover">
+                    <thead>
+                        <tr>
+                            <th>Customer</th>
+                            <th>Pickup to Drop</th>
+                            <th>Seats</th>
+                            <th>Fare</th>
+                            <th>Payment Method</th>
+                            <th>Payment Status</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var booking in Model.ActiveBookings)
+                        {
+                            <tr>
+                                <td style="min-width: 150px;">
+                                    <strong>@booking.CustomerName</strong><br />
+                                    <small class="text-muted">@booking.CustomerPhone</small>
+                                </td>
+                                <td style="min-width: 200px;">
+                                    <i class="fas fa-location-dot text-danger me-1"></i> @booking.PickupLocation<br />
+                                    <i class="fas fa-arrow-down text-muted ms-2 my-1 d-inline-block"></i><br />
+                                    <i class="fas fa-flag-checkered text-success me-1"></i> @booking.DropLocation
+                                </td>
+                                <td class="text-center">@booking.SeatsBooked</td>
+                                <td class="text-success fw-bold">Rs. @booking.Fare.ToString("N0")</td>
+                                <td id="paymentMethod_@booking.BookingId">
+                                    @if (!string.IsNullOrEmpty(booking.PaymentMethod) && booking.PaymentMethod != "Not selected")
+                                    {
+                                        <span class="badge bg-info">@booking.PaymentMethod</span>
+                                    }
+                                    else
+                                    {
+                                        <span class="badge bg-secondary">Not selected</span>
+                                    }
+                                </td>
+                                <td id="paymentStatus_@booking.BookingId">
+                                    @if (booking.PaymentStatus == "Pending")
+                                    {
+                                        <span class="badge bg-warning text-dark">Payment Pending</span>
+                                    }
+                                    else if (booking.PaymentStatus == "Paid")
+                                    {
+                                        <span class="badge bg-success">Paid</span>
+                                    }
+                                    else
+                                    {
+                                        <span class="badge bg-secondary">@booking.PaymentStatus</span>
+                                    }
+                                </td>
+                                <td style="min-width: 280px;">
+                                    <div class="d-flex flex-wrap gap-2">
+                                        <!-- Show QR Button -->
+                                        <button class="btn btn-sm btn-info" onclick="showQRCode(@booking.BookingId)" title="Show QR Code for Customer">
+                                            <i class="fas fa-qrcode me-1"></i> Show QR
+                                        </button>
+
+                                        <!-- Confirm Payment Button (Initially disabled, enabled when customer requests payment) -->
+                                        @if (booking.PaymentStatus == "Pending")
+                                        {
+                                            <button class="btn btn-sm btn-success"
+                                                    id="confirmPaymentBtn_@booking.BookingId"
+                                                    onclick="confirmPayment(@booking.BookingId, @booking.Fare)"
+                                                    disabled>
+                                                <i class="fas fa-check-circle me-1"></i> Confirm Payment
+                                            </button>
+                                        }
+
+                                        <!-- View Receipt Button (Only for paid bookings) -->
+                                        @if (booking.PaymentStatus == "Paid")
+                                        {
+                                            <button class="btn btn-sm btn-primary" onclick="viewDriverReceipt(@booking.BookingId)">
+                                                <i class="fas fa-receipt me-1"></i> View Receipt
+                                            </button>
+                                        }
+
+                                        <!-- Cancel Button -->
+                                        <button class="btn btn-sm btn-danger" onclick="cancelBooking(@booking.BookingId)">
+                                            <i class="fas fa-times me-1"></i> Cancel
+                                        </button>
+                                    </div>
+
+                                    <!-- QR Code Container (hidden by default) -->
+                                    <div id="qrContainer_@booking.BookingId" style="display:none; margin-top:10px;">
+                                        <div id="qrCode_@booking.BookingId"></div>
+                                        <small class="text-muted">Show this QR to customer to scan</small>
+                                    </div>
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+}
+else
+{
+    <div class="card shadow-sm mb-4">
+        <div class="card-body text-center py-4">
+            <i class="fas fa-calendar-check fa-3x text-muted mb-3"></i>
+            <h6 class="text-muted">No active bookings</h6>
+            <p class="small text-muted">When customers book your rides, they will appear here.</p>
+        </div>
+    </div>
+}
+<!-- Today's Schedule -->
+<div class="card shadow-sm mb-4">
+    <div class="card-body">
+        <h5 class="text-primary fw-bold mb-3"><i class="fas fa-calendar-day me-2"></i>Today's Schedule</h5>
+        <div class="table-responsive">
+            <table class="table table-hover">
+                <thead>
+                    <tr>
+                        <th>Route</th>
+                        <th>Time</th>
+                        <th>Seats</th>
+                        <th>Price</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var ride in Model.TodayRides)
+                    {
+                        <tr>
+                            <td>@ride.Source to @ride.Destination</td>
+                            <td>@ride.DepartureTime.ToString("hh:mm tt")</td>
+                            <td>@ride.AvailableSeats/@ride.TotalSeats</td>
+                            <td>Rs. @ride.Price</td>
+                            <td>
+                                <button class="btn btn-sm btn-info" onclick="viewBookings(@ride.RideId)">Bookings</button>
+                                <button class="btn btn-sm btn-danger" onclick="deleteRide(@ride.RideId)">Delete</button>
+                            </td>
+                        </tr>
+                    }
+                    @if (!Model.TodayRides.Any())
+                    {
+                        <tr>
+                            <td colspan="5" class="text-center text-muted">No rides today</td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+<!-- Upcoming Rides -->
+<div class="card shadow-sm mb-4">
+    <div class="card-body">
+        <h5 class="text-primary fw-bold mb-3"><i class="fas fa-calendar-week me-2"></i>Upcoming Rides</h5>
+        <div class="table-responsive">
+            <table class="table table-hover">
+                <thead>
+                    <tr>
+                        <th>Route</th>
+                        <th>Date & Time</th>
+                        <th>Seats</th>
+                        <th>Price</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var ride in Model.UpcomingScheduledRides)
+                    {
+                        <tr>
+                            <td>@ride.Source to @ride.Destination</td>
+                            <td>@ride.DepartureTime.ToString("MMM dd, hh:mm tt")</td>
+                            <td>@ride.AvailableSeats/@ride.TotalSeats</td>
+                            <td>Rs. @ride.Price</td>
+                            <td>
+                                <button class="btn btn-sm btn-danger" onclick="deleteRide(@ride.RideId)">Delete</button>
+                            </td>
+                        </tr>
+                    }
+                    @if (!Model.UpcomingScheduledRides.Any())
+                    {
+                        <tr>
+                            <td colspan="5" class="text-center text-muted">No upcoming rides</td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+
+<!-- Modals -->
+<div class="modal fade" id="bookingsModal" tabindex="-1">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header bg-primary text-white">
+                <h5 class="modal-title">Ride Bookings</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body" id="bookingsModalBody"></div>
+            <div class="modal-footer">
+                <button class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Completed Rides with Receipts -->
+@if (Model.CompletedBookings != null && Model.CompletedBookings.Any())
+{
+    <div class="card shadow-sm mb-4">
+        <div class="card-body">
+            <h5 class="text-primary fw-bold mb-3">
+                <i class="fas fa-history me-2"></i>Completed Rides (Last 20)
+            </h5>
+            <div class="table-responsive">
+                <table class="table table-hover">
+                    <thead>
+                        <tr>
+                            <th>Customer</th>
+                            <th>Route</th>
+                            <th>Seats</th>
+                            <th>Fare</th>
+                            <th>Payment Method</th>
+                            <th>Booking Date</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var booking in Model.CompletedBookings)
+                        {
+                            <tr>
+                                <td>
+                                    @booking.CustomerName<br />
+                                    <small class="text-muted">@booking.CustomerPhone</small>
+                                </td>
+                                <td>
+                                    @booking.PickupLocation<br />
+                                    <small>to</small><br />
+                                    @booking.DropLocation
+                                </td>
+                                <td>@booking.SeatsBooked</td>
+                                <td><span class="text-success fw-bold">Rs. @booking.Fare.ToString("N0")</span></td>
+                                <td>
+                                    <span class="badge bg-info">@(string.IsNullOrEmpty(booking.PaymentMethod) ? "Cash" : booking.PaymentMethod)</span>
+                                </td>
+                                <td>
+                                    @booking.BookingTime.ToString("MMM dd, yyyy hh:mm tt")
+                                </td>
+                                <td>
+                                    <button class="btn btn-sm btn-primary" onclick="viewDriverReceipt(@booking.BookingId)">
+                                        <i class="fas fa-receipt me-1"></i> View Receipt
+                                    </button>
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+}
+<div class="modal fade" id="driverReceiptModal" tabindex="-1">
+    <div class="modal-dialog modal-md">
+        <div class="modal-content">
+            <div class="modal-header bg-success text-white">
+                <h5 class="modal-title">Payment Receipt</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body" id="driverReceiptBody"></div>
+            <div class="modal-footer">
+                <button class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                <button class="btn btn-primary" onclick="printReceipt()">Print</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/qrcodejs@1.0.0/qrcode.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/microsoft-signalr/7.0.5/signalr.min.js"></script>
+<script src="/js/driver-dashboard.js"></script>

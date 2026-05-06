@@ -1,0 +1,295 @@
+﻿@model RideSharingApp.Models.ActiveRideViewModel
+@{
+    Layout = null;
+    ViewData["Title"] = "Track My Ride";
+}
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Track My Ride - Ride Sharing</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/microsoft-signalr/8.0.0/signalr.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .card {
+            background: white;
+            border-radius: 24px;
+            padding: 25px;
+            margin-bottom: 20px;
+            box-shadow: 0 10px 25px -5px rgba(0,0,0,0.1);
+        }
+
+        .driver-info {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        .driver-avatar {
+            width: 60px;
+            height: 60px;
+            background: #1E3A8A;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 28px;
+        }
+
+        .live-badge {
+            background: #EF4444;
+            color: white;
+            padding: 5px 12px;
+            border-radius: 50px;
+            font-size: 11px;
+            animation: pulse 1.5s infinite;
+            display: inline-block;
+        }
+
+        @@keyframes pulse {
+            0%, 100% {
+                opacity: 1;
+            }
+
+            50% {
+                opacity: 0.5;
+            }
+        }
+
+        .eta-card {
+            background: linear-gradient(135deg, #10B981 0%, #059669 100%);
+            color: white;
+            text-align: center;
+            padding: 20px;
+            border-radius: 20px;
+            margin-bottom: 20px;
+        }
+
+        .eta-value {
+            font-size: 36px;
+            font-weight: bold;
+        }
+
+        .stop-item {
+            display: flex;
+            align-items: center;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 12px;
+            background: #F3F4F6;
+        }
+
+            .stop-item.current {
+                background: linear-gradient(135deg, #10B981 0%, #059669 100%);
+                color: white;
+            }
+
+        .stop-number {
+            width: 35px;
+            height: 35px;
+            background: #1E3A8A;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 15px;
+            font-weight: bold;
+        }
+
+        .stop-item.current .stop-number {
+            background: white;
+            color: #10B981;
+        }
+
+        .btn-cancel {
+            background: #EF4444;
+            color: white;
+            border: none;
+            padding: 14px;
+            border-radius: 12px;
+            cursor: pointer;
+            width: 100%;
+            font-size: 16px;
+            font-weight: 600;
+        }
+
+        .status-badge {
+            display: inline-block;
+            padding: 4px 12px;
+            border-radius: 50px;
+            font-size: 12px;
+            font-weight: 600;
+        }
+
+        .status-confirmed {
+            background: #D1FAE5;
+            color: #065F46;
+        }
+
+        .status-pickedup {
+            background: #FEF3C7;
+            color: #92400E;
+        }
+
+        .status-inprogress {
+            background: #DBEAFE;
+            color: #1E40AF;
+        }
+
+        /* Responsive */
+        @@media (max-width: 768px) {
+            body {
+                padding: 10px;
+            }
+
+            .eta-value {
+                font-size: 28px;
+            }
+
+            .driver-info {
+                flex-wrap: wrap;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <div class="driver-info">
+                <div class="driver-avatar">🚗</div>
+                <div style="flex: 1;">
+                    <h2>@Model.DriverName</h2>
+                    <p>📞 @Model.DriverPhone</p>
+                    <p>🚘 @Model.CarModel (@Model.CarNumber) - @Model.CarColor</p>
+                </div>
+                <div>
+                    <span class="live-badge">● LIVE</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="eta-card">
+            <div style="font-size: 14px; opacity: 0.9;">Estimated Arrival</div>
+            <div class="eta-value" id="etaValue">@(Model.EstimatedTimeRemaining ?? 15)</div>
+            <div>minutes</div>
+            <div style="font-size: 12px; margin-top: 10px;" id="distanceValue">@(Model.DistanceRemaining?.ToString("0.0") ?? "?") km away</div>
+        </div>
+
+        <div class="card">
+            <h3>📍 Your Journey</h3>
+            <div id="stopsList">
+                @for (int i = 0; i < Model.Stops.Count; i++)
+                {
+                    var stop = Model.Stops[i];
+                    var isCurrent = i == Model.CurrentStopIndex;
+                    <div class="stop-item @(isCurrent ? "current" : "")">
+                        <div class="stop-number">@(i + 1)</div>
+                        <div>
+                            <div><strong>@stop.StopLocation</strong></div>
+                            @if (stop.EstimatedArrivalTime.HasValue)
+                            {
+                                <div style="font-size: 12px;">⏰ @stop.EstimatedArrivalTime.Value.ToString("hh:mm tt")</div>
+                            }
+                        </div>
+                        @if (isCurrent)
+                        {
+                            <div style="margin-left: auto; font-size: 12px;">🔄 Current</div>
+                        }
+                    </div>
+                }
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>📋 Ride Status</h3>
+            <div style="margin-top: 15px;">
+                <span class="status-badge status-@(Model.RideStatus?.ToLower() ?? "confirmed")">
+                    @(Model.RideStatus ?? "Confirmed")
+                </span>
+                <span style="margin-left: 10px;">Started: @Model.DepartureTime.ToString("hh:mm tt")</span>
+            </div>
+        </div>
+
+        <button class="btn-cancel" onclick="cancelMyRide()">❌ Cancel My Ride</button>
+    </div>
+
+    <script>
+        const connection = new signalR.HubConnectionBuilder()
+            .withUrl("/rideHub")
+            .withAutomaticReconnect()
+            .build();
+
+        let currentRideId = @Model.RideId;
+        let currentBookingId = @Model.BookingId;
+
+        connection.start().then(() => {
+            console.log("Connected to ride tracking");
+            connection.invoke("JoinRideGroup", currentRideId);
+        }).catch(err => console.error("Connection error:", err));
+
+        connection.on("DriverLocationUpdated", (lat, lng) => {
+            console.log(`Driver is at: ${lat}, ${lng}`);
+        });
+
+        connection.on("ETAUpdated", (minutes, distance) => {
+            document.getElementById("etaValue").innerText = minutes;
+            document.getElementById("distanceValue").innerHTML = `${distance} km away`;
+        });
+
+        connection.on("StopArrival", (stopOrder, stopLocation) => {
+            const stops = document.querySelectorAll('.stop-item');
+            stops.forEach((stop, index) => {
+                if (index === stopOrder - 1) {
+                    stop.classList.add('current');
+                } else if (index < stopOrder - 1) {
+                    stop.classList.remove('current');
+                    stop.style.opacity = "0.6";
+                }
+            });
+        });
+
+        connection.on("RideCancelled", (cancelledBy) => {
+            alert(`Ride has been cancelled by ${cancelledBy}`);
+            window.location.href = '/Customer/Dashboard';
+        });
+
+        async function cancelMyRide() {
+            const reason = prompt('Why do you want to cancel this ride?');
+            if (!reason) return;
+
+            const response = await fetch(`/RideTracking/CancelRide?bookingId=${currentBookingId}&reason=${encodeURIComponent(reason)}`, {
+                method: 'POST'
+            });
+            const result = await response.json();
+            if (result.success) {
+                alert(result.message);
+                window.location.href = '/Customer/Dashboard';
+            } else {
+                alert('Error: ' + result.message);
+            }
+        }
+    </script>
+</body>
+</html>

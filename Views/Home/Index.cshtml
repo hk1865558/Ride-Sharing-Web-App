@@ -1,0 +1,76 @@
+﻿@{
+    Layout = null;
+}
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ride Sharing App</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box
+        }
+
+        body {
+            font-family: 'Segoe UI',sans-serif;
+            background: linear-gradient(135deg,#667eea 0%,#764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center
+        }
+
+        .container {
+            text-align: center;
+            color: white
+        }
+
+        h1 {
+            font-size: 48px;
+            margin-bottom: 20px
+        }
+
+        p {
+            font-size: 20px;
+            margin-bottom: 30px
+        }
+
+        .buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center
+        }
+
+        .btn {
+            background: white;
+            color: #667eea;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 10px;
+            font-size: 18px;
+            font-weight: 600;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block
+        }
+
+            .btn:hover {
+                transform: translateY(-2px);
+                box-shadow: 0 5px 20px rgba(0,0,0,0.2)
+            }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚖 Welcome to Ride Sharing</h1>
+        <p>Safe, Affordable, and Convenient Rides</p>
+        <div class="buttons">
+            <a href="/Account/Login" class="btn">Login</a>
+            <a href="/Account/Register" class="btn">Register</a>
+        </div>
+    </div>
+</body>
+</html>

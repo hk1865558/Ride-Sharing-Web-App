@@ -1,0 +1,1020 @@
+﻿@model RideSharingApp.Models.ActiveRideViewModel
+@{
+    Layout = null;
+    ViewData["Title"] = "Active Ride - Driver Panel";
+}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Active Ride - Driver Panel | Ride Sharing</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/microsoft-signalr/8.0.0/signalr.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        /* Header Styles */
+        .header {
+            background: white;
+            border-radius: 20px;
+            padding: 20px 25px;
+            margin-bottom: 20px;
+            box-shadow: 0 10px 25px -5px rgba(0,0,0,0.1);
+        }
+
+        .car-info {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .car-details h2 {
+            color: #1E3A8A;
+            font-size: 24px;
+            margin-bottom: 5px;
+        }
+
+        .car-details p {
+            color: #6B7280;
+            font-size: 14px;
+        }
+
+        .seats-available {
+            background: #10B981;
+            color: white;
+            padding: 12px 24px;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 18px;
+            box-shadow: 0 4px 10px rgba(16, 185, 129, 0.3);
+        }
+
+        .live-badge {
+            background: #EF4444;
+            color: white;
+            padding: 6px 12px;
+            border-radius: 50px;
+            font-size: 12px;
+            font-weight: bold;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            animation: pulse 1.5s infinite;
+        }
+
+        @@keyframes pulse {
+            0% {
+                opacity: 1;
+                transform: scale(1);
+            }
+
+            50% {
+                opacity: 0.7;
+                transform: scale(1.05);
+            }
+
+            100% {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        .route-info {
+            margin-top: 15px;
+            padding-top: 15px;
+            border-top: 1px solid #E5E7EB;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        /* Stats Grid */
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        .stat-card {
+            background: white;
+            border-radius: 15px;
+            padding: 15px 20px;
+            text-align: center;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+
+        .stat-value {
+            font-size: 28px;
+            font-weight: bold;
+            color: #1E3A8A;
+        }
+
+        .stat-label {
+            font-size: 12px;
+            color: #6B7280;
+            margin-top: 5px;
+        }
+
+        /* Two Column Layout */
+        .two-column {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-bottom: 20px;
+        }
+
+        /* Stops Timeline Container */
+        .stops-container {
+            background: white;
+            border-radius: 20px;
+            padding: 20px;
+            box-shadow: 0 10px 25px -5px rgba(0,0,0,0.1);
+            max-height: 550px;
+            overflow-y: auto;
+        }
+
+            .stops-container h3 {
+                color: #1E3A8A;
+                margin-bottom: 15px;
+                display: flex;
+                align-items: center;
+                gap: 10px;
+            }
+
+        .stop-item {
+            display: flex;
+            align-items: center;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 12px;
+            background: #F9FAFB;
+            position: relative;
+            transition: all 0.3s ease;
+            border: 1px solid #E5E7EB;
+        }
+
+            .stop-item.current {
+                background: linear-gradient(135deg, #10B981 0%, #059669 100%);
+                color: white;
+                transform: scale(1.01);
+                box-shadow: 0 8px 20px rgba(16, 185, 129, 0.3);
+                border: none;
+            }
+
+            .stop-item.completed {
+                background: #D1FAE5;
+                opacity: 0.7;
+                text-decoration: line-through;
+            }
+
+        .stop-number {
+            width: 40px;
+            height: 40px;
+            background: #1E3A8A;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            margin-right: 15px;
+            flex-shrink: 0;
+        }
+
+        .stop-item.current .stop-number {
+            background: white;
+            color: #10B981;
+        }
+
+        .stop-details {
+            flex: 1;
+        }
+
+        .stop-location {
+            font-weight: 600;
+            font-size: 15px;
+        }
+
+        .stop-time {
+            font-size: 11px;
+            margin-top: 4px;
+        }
+
+        .stop-item.current .stop-time {
+            color: rgba(255,255,255,0.9);
+        }
+
+        .eta-badge {
+            background: #F59E0B;
+            color: white;
+            padding: 4px 10px;
+            border-radius: 20px;
+            font-size: 11px;
+            font-weight: bold;
+            margin-top: 5px;
+            display: inline-block;
+        }
+
+        /* Passengers Container */
+        .passengers-container {
+            background: white;
+            border-radius: 20px;
+            padding: 20px;
+            box-shadow: 0 10px 25px -5px rgba(0,0,0,0.1);
+            max-height: 550px;
+            overflow-y: auto;
+        }
+
+            .passengers-container h3 {
+                color: #1E3A8A;
+                margin-bottom: 15px;
+                display: flex;
+                align-items: center;
+                gap: 10px;
+            }
+
+        .passenger-card {
+            background: #F9FAFB;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 12px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: all 0.3s ease;
+            border: 1px solid #E5E7EB;
+        }
+
+            .passenger-card:hover {
+                transform: translateX(5px);
+                box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            }
+
+        .passenger-info h4 {
+            font-size: 16px;
+            margin-bottom: 5px;
+            color: #1F2937;
+        }
+
+        .passenger-route {
+            font-size: 12px;
+            color: #6B7280;
+            margin-top: 4px;
+        }
+
+        .btn-complete {
+            background: #10B981;
+            color: white;
+            border: none;
+            padding: 8px 16px;
+            border-radius: 10px;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 12px;
+            transition: all 0.2s;
+        }
+
+            .btn-complete:hover {
+                background: #059669;
+                transform: scale(1.02);
+            }
+
+        /* Requests Container */
+        .requests-container {
+            background: white;
+            border-radius: 20px;
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 10px 25px -5px rgba(0,0,0,0.1);
+        }
+
+            .requests-container h3 {
+                color: #1E3A8A;
+                margin-bottom: 15px;
+                display: flex;
+                align-items: center;
+                gap: 10px;
+            }
+
+        .request-card {
+            background: #FEF3C7;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 12px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            animation: slideIn 0.5s ease;
+            border-left: 4px solid #F59E0B;
+        }
+
+        @@keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateX(-20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        .btn-accept {
+            background: #10B981;
+            color: white;
+            border: none;
+            padding: 8px 20px;
+            border-radius: 10px;
+            cursor: pointer;
+            font-weight: 600;
+            margin: 0 5px;
+        }
+
+        .btn-reject {
+            background: #EF4444;
+            color: white;
+            border: none;
+            padding: 8px 15px;
+            border-radius: 10px;
+            cursor: pointer;
+            font-weight: 600;
+        }
+
+        /* Action Buttons */
+        .action-buttons {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            margin-top: 10px;
+        }
+
+        .btn-primary {
+            background: #1E3A8A;
+            color: white;
+            padding: 12px 30px;
+            border: none;
+            border-radius: 12px;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: 600;
+            transition: all 0.2s;
+        }
+
+            .btn-primary:hover {
+                background: #1E40AF;
+                transform: translateY(-2px);
+            }
+
+        .btn-danger {
+            background: #EF4444;
+            color: white;
+            padding: 12px 30px;
+            border: none;
+            border-radius: 12px;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: 600;
+            transition: all 0.2s;
+        }
+
+            .btn-danger:hover {
+                background: #DC2626;
+                transform: translateY(-2px);
+            }
+
+        /* Notification */
+        .notification {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            z-index: 10000;
+            animation: slideInRight 0.3s ease;
+            margin-bottom: 10px;
+        }
+
+        @@keyframes slideInRight {
+            from {
+                transform: translateX(100%);
+                opacity: 0;
+            }
+
+            to {
+                transform: translateX(0);
+                opacity: 1;
+            }
+        }
+
+        .notification-content {
+            background: white;
+            border-radius: 12px;
+            padding: 15px 20px;
+            box-shadow: 0 10px 25px -5px rgba(0,0,0,0.2);
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            min-width: 300px;
+        }
+
+        .notification-success {
+            border-left: 4px solid #10B981;
+        }
+
+        .notification-error {
+            border-left: 4px solid #EF4444;
+        }
+
+        .notification-info {
+            border-left: 4px solid #3B82F6;
+        }
+
+        .notification-warning {
+            border-left: 4px solid #F59E0B;
+        }
+
+        /* Empty State */
+        .empty-state {
+            text-align: center;
+            padding: 40px;
+            color: #9CA3AF;
+        }
+
+        /* Responsive */
+        @@media (max-width: 768px) {
+            body {
+                padding: 10px;
+            }
+
+            .two-column {
+                grid-template-columns: 1fr;
+            }
+
+            .car-info {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .action-buttons {
+                flex-direction: column;
+            }
+
+            .btn-primary, .btn-danger {
+                width: 100%;
+            }
+
+            .notification-content {
+                min-width: 250px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <div class="car-info">
+                <div class="car-details">
+                    <h2>🚗 @Model.CarModel <span style="font-size: 14px; color: #6B7280;">(@Model.CarNumber)</span></h2>
+                    <p>🎨 Color: @Model.CarColor | 👨‍✈️ Driver: @Model.DriverName | 📞 @Model.DriverPhone</p>
+                </div>
+                <div class="seats-available" id="seatsDisplay">
+                    💺 <span id="availableSeats">@Model.AvailableSeats</span> / @Model.TotalSeats Seats Available
+                </div>
+            </div>
+            <div class="route-info">
+                <div>
+                    <span class="live-badge">
+                        <span>●</span> LIVE TRACKING
+                    </span>
+                    <span style="margin-left: 10px; font-size: 13px;">📍 @Model.Source → @Model.Destination</span>
+                </div>
+                <div style="font-size: 13px; color: #6B7280;">
+                    Started: @Model.DepartureTime.ToString("hh:mm tt")
+                </div>
+            </div>
+        </div>
+
+        <!-- Statistics -->
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-value" id="passengerCount">@Model.Passengers.Count(p => !p.IsCompleted)</div>
+                <div class="stat-label">Current Passengers</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value">@Model.Stops.Count</div>
+                <div class="stat-label">Total Stops</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value" id="completedStops">@Model.Stops.Count(s => s.StopStatus == "Reached")</div>
+                <div class="stat-label">Completed Stops</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value" id="etaMinutes">@(Model.EstimatedTimeRemaining ?? 0)</div>
+                <div class="stat-label">ETA (minutes)</div>
+            </div>
+        </div>
+
+        <!-- Two Column Layout -->
+        <div class="two-column">
+            <!-- Left Column: Stops Timeline -->
+            <div class="stops-container">
+                <h3>
+                    <span>📍</span> Ride Stops & ETA
+                    <span style="font-size: 12px; margin-left: auto;">Current Stop Highlighted</span>
+                </h3>
+                <div id="stopsList">
+                    @if (Model.Stops.Any())
+                    {
+                        for (int i = 0; i < Model.Stops.Count; i++)
+                        {
+                            var stop = Model.Stops[i];
+                            var isCurrent = i == Model.CurrentStopIndex;
+                            var isCompleted = stop.StopStatus == "Reached";
+                            <div class="stop-item @(isCurrent ? "current" : "") @(isCompleted ? "completed" : "")" data-stop-order="@stop.StopOrder">
+                                <div class="stop-number">@(i + 1)</div>
+                                <div class="stop-details">
+                                    <div class="stop-location">📍 @stop.StopLocation</div>
+                                    @if (stop.EstimatedArrivalTime.HasValue)
+                                    {
+                                        <div class="stop-time">⏰ Estimated: @stop.EstimatedArrivalTime.Value.ToString("hh:mm tt")</div>
+                                    }
+                                    @if (stop.ActualArrivalTime.HasValue)
+                                    {
+                                        <div class="stop-time">✅ Arrived: @stop.ActualArrivalTime.Value.ToString("hh:mm tt")</div>
+                                    }
+                                    @if (isCurrent && !isCompleted && Model.EstimatedTimeRemaining.HasValue)
+                                    {
+                                        <div class="eta-badge" id="etaBadge">
+                                            🚀 @Model.EstimatedTimeRemaining mins to arrival
+                                        </div>
+                                    }
+                                </div>
+                                @if (isCurrent && stop.StopStatus != "Reached")
+                                {
+                                    <button class="btn-primary" onclick="arriveAtStop(@stop.StopOrder, '@stop.StopLocation')" style="padding: 8px 16px; font-size: 12px;">
+                                        ✅ Arrived
+                                    </button>
+                                }
+                            </div>
+                        }
+                    }
+                    else
+                    {
+                        <div class="empty-state">No stops configured for this ride</div>
+                    }
+                </div>
+            </div>
+
+            <!-- Right Column: Passengers -->
+            <div class="passengers-container">
+                <h3>
+                    <span>👥</span> Passengers On Board
+                    <span style="font-size: 12px; margin-left: auto;">Tap Complete when passenger exits</span>
+                </h3>
+                <div id="passengersList">
+                    @if (Model.Passengers.Any(p => !p.IsCompleted))
+                    {
+                        foreach (var passenger in Model.Passengers.Where(p => !p.IsCompleted))
+                        {
+                            <div class="passenger-card" data-booking-id="@passenger.BookingId">
+                                <div class="passenger-info">
+                                    <h4>👤 @passenger.PassengerName</h4>
+                                    <div class="passenger-route">
+                                        📍 Pickup: @passenger.PickupLocation<br>
+                                        🎯 Drop: @passenger.DropLocation
+                                    </div>
+                                    <div style="font-size: 11px; color: #6B7280; margin-top: 5px;">
+                                        🪑 @passenger.SeatsBooked seat(s) | 📞 @passenger.PassengerPhone
+                                    </div>
+                                </div>
+                                <button class="btn-complete" onclick="completePassengerRide(@passenger.BookingId)">
+                                    ✅ Complete
+                                </button>
+                            </div>
+                        }
+                    }
+                    else
+                    {
+                        <div class="empty-state">
+                            <div>🚗 No passengers on board yet</div>
+                            <div style="font-size: 12px; margin-top: 10px;">Accept ride requests to add passengers</div>
+                        </div>
+                    }
+                </div>
+
+                @if (Model.Passengers.Any(p => p.IsCompleted))
+                {
+                    <div style="margin-top: 15px;">
+                        <h4 style="color: #6B7280; font-size: 14px;">✓ Completed Passengers</h4>
+                        @foreach (var passenger in Model.Passengers.Where(p => p.IsCompleted))
+                        {
+                            <div style="padding: 8px 12px; background: #D1FAE5; border-radius: 8px; margin-top: 5px; font-size: 13px;">
+                                ✓ @passenger.PassengerName - Completed
+                            </div>
+                        }
+                    </div>
+                }
+            </div>
+        </div>
+
+        <!-- Pending Ride Requests -->
+        <div class="requests-container" id="requestsContainer">
+            <h3>
+                <span>📨</span> New Ride Requests
+                <span style="font-size: 12px; margin-left: auto;">Accept or reject incoming requests</span>
+            </h3>
+            <div id="requestsList">
+                @if (Model.PendingRequests.Any())
+                {
+                    foreach (var request in Model.PendingRequests)
+                    {
+                        <div class="request-card" data-request-id="@request.RequestId">
+                            <div>
+                                <h4>👤 @request.CustomerName</h4>
+                                <div style="font-size: 13px;">📍 Pickup: @request.PickupLocation</div>
+                                <div style="font-size: 13px;">🎯 Drop: @request.DropLocation</div>
+                                <div style="font-size: 12px; color: #92400E; margin-top: 5px;">
+                                    🪑 @request.SeatsRequested seats | ⏰ @request.RequestedAt.ToString("hh:mm tt")
+                                </div>
+                            </div>
+                            <div>
+                                <button class="btn-accept" onclick="acceptRideRequest(@request.RequestId)">
+                                    ✓ Accept
+                                </button>
+                                <button class="btn-reject" onclick="rejectRideRequest(@request.RequestId)">
+                                    ✗ Reject
+                                </button>
+                            </div>
+                        </div>
+                    }
+                }
+                else
+                {
+                    <div class="empty-state">
+                        <div>📭 No pending ride requests</div>
+                        <div style="font-size: 12px; margin-top: 10px;">Share your ride code with customers to receive requests</div>
+                    </div>
+                }
+            </div>
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="action-buttons">
+            <button class="btn-primary" onclick="window.location.href='/Driver/Dashboard'">
+                🏠 Back to Dashboard
+            </button>
+            <button class="btn-danger" onclick="cancelEntireRide()">
+                ❌ Cancel Entire Ride
+            </button>
+        </div>
+    </div>
+
+    <script>
+        // SignalR Connection
+        const connection = new signalR.HubConnectionBuilder()
+            .withUrl("/rideHub")
+            .withAutomaticReconnect([0, 2000, 5000, 10000, 30000])
+            .configureLogging(signalR.LogLevel.Information)
+            .build();
+
+        let currentRideId = @Model.RideId;
+        let currentBookingId = @Model.BookingId;
+
+        // Start SignalR Connection
+        async function startConnection() {
+            try {
+                await connection.start();
+                console.log("✅ SignalR Connected!");
+                await connection.invoke("JoinRideGroup", currentRideId);
+                console.log(`Joined ride group: ride_${currentRideId}`);
+                showNotification("Connected to real-time updates", "success");
+            } catch (err) {
+                console.error("SignalR Connection Error:", err);
+                showNotification("Reconnecting...", "warning");
+                setTimeout(startConnection, 5000);
+            }
+        }
+
+        // SignalR Event Handlers
+        connection.on("PassengerCompleted", (bookingId, availableSeats) => {
+            console.log(`Passenger ${bookingId} completed. Seats available: ${availableSeats}`);
+            updateSeatDisplay(availableSeats);
+            removePassengerFromList(bookingId);
+            updatePassengerCount();
+            showNotification(`✅ Passenger completed! ${availableSeats} seats now available.`, "success");
+            playNotificationSound();
+        });
+
+        connection.on("NewRideRequest", (requestData) => {
+            console.log("New ride request:", requestData);
+            addRideRequestCard(requestData);
+            updatePendingRequestsCount();
+            showNotification(`📨 New ride request from ${requestData.customerName}!`, "info");
+            playNotificationSound();
+        });
+
+        connection.on("SeatsUpdated", (availableSeats) => {
+            updateSeatDisplay(availableSeats);
+        });
+
+        connection.on("ETAUpdated", (minutesRemaining, distanceRemaining) => {
+            const etaBadge = document.getElementById("etaBadge");
+            if (etaBadge) {
+                etaBadge.innerHTML = `🚀 ${minutesRemaining} mins to arrival (${distanceRemaining} km)`;
+            }
+            document.getElementById("etaMinutes").innerText = minutesRemaining;
+        });
+
+        connection.on("StopArrival", (stopOrder, stopLocation) => {
+            console.log(`Arrived at stop ${stopOrder}: ${stopLocation}`);
+            highlightStop(stopOrder);
+            updateCompletedStopsCount();
+            showNotification(`📍 Arrived at ${stopLocation}`, "info");
+        });
+
+        connection.on("RideCancelled", (cancelledBy) => {
+            showNotification(`⚠️ Ride cancelled by ${cancelledBy}`, "error");
+            setTimeout(() => {
+                window.location.href = '/Driver/Dashboard';
+            }, 2000);
+        });
+
+        // Helper Functions
+        function updateSeatDisplay(availableSeats) {
+            document.getElementById("availableSeats").innerText = availableSeats;
+            const seatsDisplay = document.getElementById("seatsDisplay");
+            if (availableSeats === 0) {
+                seatsDisplay.style.background = "#EF4444";
+                seatsDisplay.style.boxShadow = "0 4px 10px rgba(239, 68, 68, 0.3)";
+            } else {
+                seatsDisplay.style.background = "#10B981";
+                seatsDisplay.style.boxShadow = "0 4px 10px rgba(16, 185, 129, 0.3)";
+            }
+        }
+
+        function updatePassengerCount() {
+            const currentPassengers = document.querySelectorAll('.passenger-card:not([data-completed="true"])').length;
+            document.getElementById("passengerCount").innerText = currentPassengers;
+        }
+
+        function updateCompletedStopsCount() {
+            const completedStops = document.querySelectorAll('.stop-item.completed').length;
+            document.getElementById("completedStops").innerText = completedStops;
+        }
+
+        function updatePendingRequestsCount() {
+            const pendingRequests = document.querySelectorAll('.request-card').length;
+            const requestsContainer = document.getElementById("requestsContainer");
+            if (pendingRequests === 0) {
+                document.getElementById("requestsList").innerHTML = `
+                    <div class="empty-state">
+                        <div>📭 No pending ride requests</div>
+                        <div style="font-size: 12px; margin-top: 10px;">Share your ride code to receive requests</div>
+                    </div>
+                `;
+            }
+        }
+
+        function removePassengerFromList(bookingId) {
+            const passengerCard = document.querySelector(`.passenger-card[data-booking-id="${bookingId}"]`);
+            if (passengerCard) {
+                passengerCard.style.opacity = "0";
+                passengerCard.style.transform = "translateX(100%)";
+                setTimeout(() => {
+                    passengerCard.remove();
+                    updatePassengerCount();
+                }, 300);
+            }
+        }
+
+        function addRideRequestCard(requestData) {
+            const requestsList = document.getElementById("requestsList");
+
+            const emptyState = requestsList.querySelector(".empty-state");
+            if (emptyState) emptyState.remove();
+
+            const card = document.createElement("div");
+            card.className = "request-card";
+            card.setAttribute("data-request-id", requestData.requestId);
+            card.innerHTML = `
+                <div>
+                    <h4>👤 ${escapeHtml(requestData.customerName)}</h4>
+                    <div style="font-size: 13px;">📍 Pickup: ${escapeHtml(requestData.pickupLocation)}</div>
+                    <div style="font-size: 13px;">🎯 Drop: ${escapeHtml(requestData.dropLocation)}</div>
+                    <div style="font-size: 12px; color: #92400E; margin-top: 5px;">
+                        🪑 ${requestData.seatsRequested} seats | ⏰ ${new Date(requestData.requestedAt).toLocaleTimeString()}
+                    </div>
+                </div>
+                <div>
+                    <button class="btn-accept" onclick="acceptRideRequest(${requestData.requestId})">
+                        ✓ Accept
+                    </button>
+                    <button class="btn-reject" onclick="rejectRideRequest(${requestData.requestId})">
+                        ✗ Reject
+                    </button>
+                </div>
+            `;
+            requestsList.insertBefore(card, requestsList.firstChild);
+        }
+
+        function highlightStop(stopOrder) {
+            const stops = document.querySelectorAll('.stop-item');
+            stops.forEach((stop, index) => {
+                if (index === stopOrder - 1) {
+                    stop.classList.add('current');
+                    stop.classList.remove('completed');
+                } else if (index < stopOrder - 1) {
+                    stop.classList.add('completed');
+                    stop.classList.remove('current');
+                }
+            });
+        }
+
+        function showNotification(message, type) {
+            const notification = document.createElement("div");
+            notification.className = `notification notification-${type}`;
+            notification.innerHTML = `
+                <div class="notification-content">
+                    <span>${escapeHtml(message)}</span>
+                    <button onclick="this.parentElement.parentElement.remove()" style="background: none; border: none; font-size: 20px; cursor: pointer; color: #6B7280;">×</button>
+                </div>
+            `;
+            document.body.appendChild(notification);
+            setTimeout(() => {
+                if (notification) notification.remove();
+            }, 5000);
+        }
+
+        function playNotificationSound() {
+            try {
+                const audioContext = new (window.AudioContext || window.webkitAudioContext)();
+                const oscillator = audioContext.createOscillator();
+                const gainNode = audioContext.createGain();
+                oscillator.connect(gainNode);
+                gainNode.connect(audioContext.destination);
+                oscillator.frequency.value = 800;
+                gainNode.gain.value = 0.1;
+                oscillator.start();
+                setTimeout(() => {
+                    oscillator.stop();
+                    audioContext.close();
+                }, 200);
+            } catch(e) {
+                console.log("Sound not supported");
+            }
+        }
+
+        function escapeHtml(text) {
+            const div = document.createElement('div');
+            div.textContent = text;
+            return div.innerHTML;
+        }
+
+        // API Calls
+        async function arriveAtStop(stopOrder, stopLocation) {
+            if (!confirm(`✅ Have you arrived at ${stopLocation}?`)) return;
+
+            try {
+                const response = await fetch('/RideTracking/ArriveAtStop', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        bookingId: currentBookingId,
+                        stopOrder: stopOrder,
+                        stopLocation: stopLocation
+                    })
+                });
+                const result = await response.json();
+                if (result.success) {
+                    showNotification(result.message, "success");
+                    setTimeout(() => location.reload(), 500);
+                } else {
+                    showNotification("Error: " + result.message, "error");
+                }
+            } catch (error) {
+                showNotification("Error: " + error.message, "error");
+            }
+        }
+
+        async function completePassengerRide(passengerBookingId) {
+            if (!confirm('✅ Mark this passenger\'s ride as completed?')) return;
+
+            try {
+                const response = await fetch(`/RideTracking/CompletePassengerRide?bookingId=${currentBookingId}&passengerBookingId=${passengerBookingId}`, {
+                    method: 'POST'
+                });
+                const result = await response.json();
+                if (result.success) {
+                    showNotification(result.message, "success");
+                    if (result.availableSeats) updateSeatDisplay(result.availableSeats);
+                    setTimeout(() => location.reload(), 500);
+                } else {
+                    showNotification("Error: " + result.message, "error");
+                }
+            } catch (error) {
+                showNotification("Error: " + error.message, "error");
+            }
+        }
+
+        async function acceptRideRequest(requestId) {
+            try {
+                const response = await fetch('/RideTracking/AcceptRideRequest', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ requestId: requestId })
+                });
+                const result = await response.json();
+                if (result.success) {
+                    showNotification(result.message, "success");
+                    if (result.availableSeats) updateSeatDisplay(result.availableSeats);
+                    setTimeout(() => location.reload(), 500);
+                } else {
+                    showNotification("Error: " + result.message, "error");
+                }
+            } catch (error) {
+                showNotification("Error: " + error.message, "error");
+            }
+        }
+
+        async function rejectRideRequest(requestId) {
+            if (!confirm('Reject this ride request?')) return;
+
+            try {
+                const response = await fetch('/RideTracking/RejectRideRequest', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ requestId: requestId })
+                });
+                const result = await response.json();
+                if (result.success) {
+                    showNotification("Ride request rejected", "info");
+                    const requestCard = document.querySelector(`.request-card[data-request-id="${requestId}"]`);
+                    if (requestCard) requestCard.remove();
+                    updatePendingRequestsCount();
+                }
+            } catch (error) {
+                showNotification("Error: " + error.message, "error");
+            }
+        }
+
+        async function cancelEntireRide() {
+            const reason = prompt('❌ Enter cancellation reason:', 'Driver cancelled the ride');
+            if (!reason) return;
+
+            if (!confirm('⚠️ Are you sure you want to cancel the entire ride?')) return;
+
+            try {
+                const response = await fetch(`/RideTracking/CancelRide?bookingId=${currentBookingId}&reason=${encodeURIComponent(reason)}`, {
+                    method: 'POST'
+                });
+                const result = await response.json();
+                if (result.success) {
+                    showNotification(result.message, "success");
+                    setTimeout(() => {
+                        window.location.href = '/Driver/Dashboard';
+                    }, 2000);
+                } else {
+                    showNotification("Error: " + result.message, "error");
+                }
+            } catch (error) {
+                showNotification("Error: " + error.message, "error");
+            }
+        }
+
+        let refreshInterval = setInterval(() => {
+            location.reload();
+        }, 30000);
+
+        startConnection();
+
+        window.addEventListener('beforeunload', () => {
+            if (connection.state === signalR.HubConnectionState.Connected) {
+                connection.invoke("LeaveRideGroup", currentRideId);
+            }
+            clearInterval(refreshInterval);
+        });
+    </script>
+</body>
+</html>

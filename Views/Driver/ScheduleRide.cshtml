@@ -1,0 +1,372 @@
+﻿@model RideSharingApp.Models.ScheduleRideViewModel
+@{
+    Layout = "~/Views/Shared/_Layout.cshtml";
+    ViewData["Title"] = "Schedule Ride";
+}
+
+<div class="row justify-content-center">
+    <div class="col-md-8">
+        <div class="card shadow-sm border-0 rounded-4">
+            <div class="card-header bg-primary text-white rounded-4 rounded-bottom-0">
+                <h4 class="mb-0 fw-bold"><i class="fas fa-calendar-plus me-2"></i>Schedule a Ride</h4>
+            </div>
+            <div class="card-body p-4">
+                @if (TempData["Success"] != null)
+                {
+                    <div class="alert alert-success alert-dismissible fade show">
+                        <i class="fas fa-check-circle me-2"></i> @TempData["Success"]
+                        <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                    </div>
+                }
+                @if (TempData["Error"] != null)
+                {
+                    <div class="alert alert-danger alert-dismissible fade show">
+                        <i class="fas fa-exclamation-circle me-2"></i> @TempData["Error"]
+                        <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                    </div>
+                }
+
+                <form asp-action="ScheduleRide" method="post" id="scheduleForm">
+                    @Html.AntiForgeryToken()
+                    <div asp-validation-summary="ModelOnly" class="alert alert-danger"></div>
+
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label fw-semibold">
+                                <i class="fas fa-map-marker-alt text-danger me-1"></i> From (Pickup Location)
+                            </label>
+                            <select id="sourceDropdown" name="Source" class="form-select" required>
+                                <option value="">-- Select Pickup Location --</option>
+                                <option value="Saddar Rawalpindi">Saddar Rawalpindi</option>
+                                <option value="Commercial Market Rawalpindi">Commercial Market Rawalpindi</option>
+                                <option value="Akalgarh Rawalpindi">Akalgarh Rawalpindi</option>
+                                <option value="Sixth Road Rawalpindi">Sixth Road Rawalpindi</option>
+                                <option value="Raja Bazar Rawalpindi">Raja Bazar Rawalpindi</option>
+                                <option value="Tench Bhatta Rawalpindi">Tench Bhatta Rawalpindi</option>
+                                <option value="Pir Wadhai Rawalpindi">Pir Wadhai Rawalpindi</option>
+                                <option value="Chaklala Scheme 3 Rawalpindi">Chaklala Scheme 3 Rawalpindi</option>
+                                <option value="New Town Rawalpindi">New Town Rawalpindi</option>
+                                <option value="Khanna Pul Rawalpindi">Khanna Pul Rawalpindi</option>
+                            </select>
+                        </div>
+
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label fw-semibold">
+                                <i class="fas fa-flag-checkered text-success me-1"></i> To (Destination)
+                            </label>
+                            <select id="destinationDropdown" name="Destination" class="form-select" required>
+                                <option value="">-- Select Destination --</option>
+                                <option value="Saddar Rawalpindi">Saddar Rawalpindi</option>
+                                <option value="Commercial Market Rawalpindi">Commercial Market Rawalpindi</option>
+                                <option value="Akalgarh Rawalpindi">Akalgarh Rawalpindi</option>
+                                <option value="Sixth Road Rawalpindi">Sixth Road Rawalpindi</option>
+                                <option value="Raja Bazar Rawalpindi">Raja Bazar Rawalpindi</option>
+                                <option value="Tench Bhatta Rawalpindi">Tench Bhatta Rawalpindi</option>
+                                <option value="Pir Wadhai Rawalpindi">Pir Wadhai Rawalpindi</option>
+                                <option value="Chaklala Scheme 3 Rawalpindi">Chaklala Scheme 3 Rawalpindi</option>
+                                <option value="New Town Rawalpindi">New Town Rawalpindi</option>
+                                <option value="Khanna Pul Rawalpindi">Khanna Pul Rawalpindi</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label fw-semibold">
+                                <i class="fas fa-road me-1"></i> Distance (KM)
+                            </label>
+                            <input type="text" id="distanceDisplay" class="form-control bg-light" readonly placeholder="Select from and to" />
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label fw-semibold">
+                                <i class="fas fa-rupee-sign me-1"></i> Price per Seat (Rs.)
+                            </label>
+                            <div class="input-group">
+                                <span class="input-group-text">Rs.</span>
+                                <input asp-for="Price" id="priceInput" type="number" step="10" class="form-control" required />
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label asp-for="DepartureTime" class="form-label fw-semibold">
+                                <i class="fas fa-calendar-alt me-1"></i> Departure Date & Time
+                            </label>
+                            <input asp-for="DepartureTime" type="datetime-local" class="form-control" required />
+                            <span asp-validation-for="DepartureTime" class="text-danger small"></span>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label asp-for="TotalSeats" class="form-label fw-semibold">
+                                <i class="fas fa-chair me-1"></i> Total Seats Available
+                            </label>
+                            <input asp-for="TotalSeats" type="number" min="1" max="8" class="form-control" required />
+                            <span asp-validation-for="TotalSeats" class="text-danger small"></span>
+                        </div>
+                    </div>
+
+                    <div class="d-grid gap-2 mt-3">
+                        <button type="submit" class="btn btn-success btn-lg py-2 fw-semibold">
+                            <i class="fas fa-calendar-check me-2"></i> Schedule Ride
+                        </button>
+                        <a href="/Driver/Dashboard" class="btn btn-outline-secondary">
+                            <i class="fas fa-arrow-left me-2"></i> Back to Dashboard
+                        </a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script>
+    // Rate per KM - Rs. 20
+    const RATE_PER_KM = 20;
+
+    // 10 Locations in order
+    const locations = [
+        "Saddar Rawalpindi",
+        "Commercial Market Rawalpindi",
+        "Akalgarh Rawalpindi",
+        "Sixth Road Rawalpindi",
+        "Raja Bazar Rawalpindi",
+        "Tench Bhatta Rawalpindi",
+        "Pir Wadhai Rawalpindi",
+        "Chaklala Scheme 3 Rawalpindi",
+        "New Town Rawalpindi",
+        "Khanna Pul Rawalpindi"
+    ];
+
+    // Distance matrix for all 10x10 combinations
+    const distanceMap = {
+        // Saddar Rawalpindi (index 0)
+        "Saddar Rawalpindi-Commercial Market Rawalpindi": 5,
+        "Saddar Rawalpindi-Akalgarh Rawalpindi": 8,
+        "Saddar Rawalpindi-Sixth Road Rawalpindi": 4,
+        "Saddar Rawalpindi-Raja Bazar Rawalpindi": 3,
+        "Saddar Rawalpindi-Tench Bhatta Rawalpindi": 7,
+        "Saddar Rawalpindi-Pir Wadhai Rawalpindi": 6,
+        "Saddar Rawalpindi-Chaklala Scheme 3 Rawalpindi": 9,
+        "Saddar Rawalpindi-New Town Rawalpindi": 7,
+        "Saddar Rawalpindi-Khanna Pul Rawalpindi": 12,
+
+        // Commercial Market Rawalpindi (index 1)
+        "Commercial Market Rawalpindi-Saddar Rawalpindi": 5,
+        "Commercial Market Rawalpindi-Akalgarh Rawalpindi": 6,
+        "Commercial Market Rawalpindi-Sixth Road Rawalpindi": 4,
+        "Commercial Market Rawalpindi-Raja Bazar Rawalpindi": 3,
+        "Commercial Market Rawalpindi-Tench Bhatta Rawalpindi": 8,
+        "Commercial Market Rawalpindi-Pir Wadhai Rawalpindi": 5,
+        "Commercial Market Rawalpindi-Chaklala Scheme 3 Rawalpindi": 7,
+        "Commercial Market Rawalpindi-New Town Rawalpindi": 6,
+        "Commercial Market Rawalpindi-Khanna Pul Rawalpindi": 10,
+
+        // Akalgarh Rawalpindi (index 2)
+        "Akalgarh Rawalpindi-Saddar Rawalpindi": 8,
+        "Akalgarh Rawalpindi-Commercial Market Rawalpindi": 6,
+        "Akalgarh Rawalpindi-Sixth Road Rawalpindi": 5,
+        "Akalgarh Rawalpindi-Raja Bazar Rawalpindi": 7,
+        "Akalgarh Rawalpindi-Tench Bhatta Rawalpindi": 9,
+        "Akalgarh Rawalpindi-Pir Wadhai Rawalpindi": 6,
+        "Akalgarh Rawalpindi-Chaklala Scheme 3 Rawalpindi": 8,
+        "Akalgarh Rawalpindi-New Town Rawalpindi": 7,
+        "Akalgarh Rawalpindi-Khanna Pul Rawalpindi": 11,
+
+        // Sixth Road Rawalpindi (index 3)
+        "Sixth Road Rawalpindi-Saddar Rawalpindi": 4,
+        "Sixth Road Rawalpindi-Commercial Market Rawalpindi": 4,
+        "Sixth Road Rawalpindi-Akalgarh Rawalpindi": 5,
+        "Sixth Road Rawalpindi-Raja Bazar Rawalpindi": 3,
+        "Sixth Road Rawalpindi-Tench Bhatta Rawalpindi": 6,
+        "Sixth Road Rawalpindi-Pir Wadhai Rawalpindi": 5,
+        "Sixth Road Rawalpindi-Chaklala Scheme 3 Rawalpindi": 7,
+        "Sixth Road Rawalpindi-New Town Rawalpindi": 5,
+        "Sixth Road Rawalpindi-Khanna Pul Rawalpindi": 9,
+
+        // Raja Bazar Rawalpindi (index 4)
+        "Raja Bazar Rawalpindi-Saddar Rawalpindi": 3,
+        "Raja Bazar Rawalpindi-Commercial Market Rawalpindi": 3,
+        "Raja Bazar Rawalpindi-Akalgarh Rawalpindi": 7,
+        "Raja Bazar Rawalpindi-Sixth Road Rawalpindi": 3,
+        "Raja Bazar Rawalpindi-Tench Bhatta Rawalpindi": 5,
+        "Raja Bazar Rawalpindi-Pir Wadhai Rawalpindi": 4,
+        "Raja Bazar Rawalpindi-Chaklala Scheme 3 Rawalpindi": 6,
+        "Raja Bazar Rawalpindi-New Town Rawalpindi": 5,
+        "Raja Bazar Rawalpindi-Khanna Pul Rawalpindi": 8,
+
+        // Tench Bhatta Rawalpindi (index 5)
+        "Tench Bhatta Rawalpindi-Saddar Rawalpindi": 7,
+        "Tench Bhatta Rawalpindi-Commercial Market Rawalpindi": 8,
+        "Tench Bhatta Rawalpindi-Akalgarh Rawalpindi": 9,
+        "Tench Bhatta Rawalpindi-Sixth Road Rawalpindi": 6,
+        "Tench Bhatta Rawalpindi-Raja Bazar Rawalpindi": 5,
+        "Tench Bhatta Rawalpindi-Pir Wadhai Rawalpindi": 4,
+        "Tench Bhatta Rawalpindi-Chaklala Scheme 3 Rawalpindi": 8,
+        "Tench Bhatta Rawalpindi-New Town Rawalpindi": 7,
+        "Tench Bhatta Rawalpindi-Khanna Pul Rawalpindi": 10,
+
+        // Pir Wadhai Rawalpindi (index 6)
+        "Pir Wadhai Rawalpindi-Saddar Rawalpindi": 6,
+        "Pir Wadhai Rawalpindi-Commercial Market Rawalpindi": 5,
+        "Pir Wadhai Rawalpindi-Akalgarh Rawalpindi": 6,
+        "Pir Wadhai Rawalpindi-Sixth Road Rawalpindi": 5,
+        "Pir Wadhai Rawalpindi-Raja Bazar Rawalpindi": 4,
+        "Pir Wadhai Rawalpindi-Tench Bhatta Rawalpindi": 4,
+        "Pir Wadhai Rawalpindi-Chaklala Scheme 3 Rawalpindi": 6,
+        "Pir Wadhai Rawalpindi-New Town Rawalpindi": 5,
+        "Pir Wadhai Rawalpindi-Khanna Pul Rawalpindi": 9,
+
+        // Chaklala Scheme 3 Rawalpindi (index 7)
+        "Chaklala Scheme 3 Rawalpindi-Saddar Rawalpindi": 9,
+        "Chaklala Scheme 3 Rawalpindi-Commercial Market Rawalpindi": 7,
+        "Chaklala Scheme 3 Rawalpindi-Akalgarh Rawalpindi": 8,
+        "Chaklala Scheme 3 Rawalpindi-Sixth Road Rawalpindi": 7,
+        "Chaklala Scheme 3 Rawalpindi-Raja Bazar Rawalpindi": 6,
+        "Chaklala Scheme 3 Rawalpindi-Tench Bhatta Rawalpindi": 8,
+        "Chaklala Scheme 3 Rawalpindi-Pir Wadhai Rawalpindi": 6,
+        "Chaklala Scheme 3 Rawalpindi-New Town Rawalpindi": 4,
+        "Chaklala Scheme 3 Rawalpindi-Khanna Pul Rawalpindi": 8,
+
+        // New Town Rawalpindi (index 8)
+        "New Town Rawalpindi-Saddar Rawalpindi": 7,
+        "New Town Rawalpindi-Commercial Market Rawalpindi": 6,
+        "New Town Rawalpindi-Akalgarh Rawalpindi": 7,
+        "New Town Rawalpindi-Sixth Road Rawalpindi": 5,
+        "New Town Rawalpindi-Raja Bazar Rawalpindi": 5,
+        "New Town Rawalpindi-Tench Bhatta Rawalpindi": 7,
+        "New Town Rawalpindi-Pir Wadhai Rawalpindi": 5,
+        "New Town Rawalpindi-Chaklala Scheme 3 Rawalpindi": 4,
+        "New Town Rawalpindi-Khanna Pul Rawalpindi": 8,
+
+        // Khanna Pul Rawalpindi (index 9)
+        "Khanna Pul Rawalpindi-Saddar Rawalpindi": 12,
+        "Khanna Pul Rawalpindi-Commercial Market Rawalpindi": 10,
+        "Khanna Pul Rawalpindi-Akalgarh Rawalpindi": 11,
+        "Khanna Pul Rawalpindi-Sixth Road Rawalpindi": 9,
+        "Khanna Pul Rawalpindi-Raja Bazar Rawalpindi": 8,
+        "Khanna Pul Rawalpindi-Tench Bhatta Rawalpindi": 10,
+        "Khanna Pul Rawalpindi-Pir Wadhai Rawalpindi": 9,
+        "Khanna Pul Rawalpindi-Chaklala Scheme 3 Rawalpindi": 8,
+        "Khanna Pul Rawalpindi-New Town Rawalpindi": 8
+    };
+
+    function calculateDistanceAndPrice() {
+        var source = document.getElementById('sourceDropdown').value;
+        var destination = document.getElementById('destinationDropdown').value;
+
+        if (source && destination) {
+            if (source === destination) {
+                document.getElementById('distanceDisplay').value = "Same location";
+                document.getElementById('priceInput').value = "";
+                return;
+            }
+
+            var key = source + '-' + destination;
+            var distance = distanceMap[key];
+
+            if (distance) {
+                var price = distance * RATE_PER_KM;
+                document.getElementById('distanceDisplay').value = distance + " KM";
+                document.getElementById('priceInput').value = price;
+            } else {
+                document.getElementById('distanceDisplay').value = "Route not found";
+                document.getElementById('priceInput').value = "";
+            }
+        } else {
+            document.getElementById('distanceDisplay').value = "";
+            document.getElementById('priceInput').value = "";
+        }
+    }
+
+    // Attach event listeners
+    document.getElementById('sourceDropdown').addEventListener('change', calculateDistanceAndPrice);
+    document.getElementById('destinationDropdown').addEventListener('change', calculateDistanceAndPrice);
+
+    // Form validation
+    document.getElementById('scheduleForm').addEventListener('submit', function(e) {
+        var source = document.getElementById('sourceDropdown').value;
+        var destination = document.getElementById('destinationDropdown').value;
+        var distance = document.getElementById('distanceDisplay').value;
+        var price = document.getElementById('priceInput').value;
+        var departureTime = document.querySelector('[asp-for="DepartureTime"]').value;
+
+        if (!source) {
+            e.preventDefault();
+            alert('❌ Please select pickup location!');
+            return false;
+        }
+
+        if (!destination) {
+            e.preventDefault();
+            alert('❌ Please select destination!');
+            return false;
+        }
+
+        if (source === destination) {
+            e.preventDefault();
+            alert('❌ Pickup and destination cannot be the same!');
+            return false;
+        }
+
+        if (!distance || distance === "" || distance === "Route not found") {
+            e.preventDefault();
+            alert('❌ Route not found. Please select different locations.');
+            return false;
+        }
+
+        if (!price || price <= 0) {
+            e.preventDefault();
+            alert('❌ Please enter a valid price per seat!');
+            return false;
+        }
+
+        if (!departureTime) {
+            e.preventDefault();
+            alert('❌ Please select departure date and time!');
+            return false;
+        }
+
+        var selectedDateTime = new Date(departureTime);
+        var now = new Date();
+
+        if (selectedDateTime <= now) {
+            e.preventDefault();
+            alert('❌ Departure time must be in the future!');
+            return false;
+        }
+    });
+
+    // Pre-fill from URL parameters (when coming from dashboard)
+    function getQueryParam(param) {
+        var urlParams = new URLSearchParams(window.location.search);
+        return urlParams.get(param);
+    }
+
+    var prefillFrom = getQueryParam('from');
+    var prefillTo = getQueryParam('to');
+    var prefillPrice = getQueryParam('price');
+
+    if (prefillFrom && prefillTo) {
+        setTimeout(function() {
+            var sourceDropdown = document.getElementById('sourceDropdown');
+            var destDropdown = document.getElementById('destinationDropdown');
+
+            for (var i = 0; i < sourceDropdown.options.length; i++) {
+                if (sourceDropdown.options[i].value === prefillFrom) {
+                    sourceDropdown.selectedIndex = i;
+                    break;
+                }
+            }
+
+            for (var i = 0; i < destDropdown.options.length; i++) {
+                if (destDropdown.options[i].value === prefillTo) {
+                    destDropdown.selectedIndex = i;
+                    break;
+                }
+            }
+
+            calculateDistanceAndPrice();
+        }, 100);
+    }
+</script>

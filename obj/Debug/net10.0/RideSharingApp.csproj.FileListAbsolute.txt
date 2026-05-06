@@ -1,0 +1,572 @@
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\RideSharingApp.csproj.AssemblyReference.cache
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\RideSharingApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\RideSharingApp.AssemblyInfoInputs.cache
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\RideSharingApp.AssemblyInfo.cs
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\RideSharingApp.csproj.CoreCompileInputs.cache
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\RideSharingApp.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\RideSharingApp.RazorAssemblyInfo.cache
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\RideSharingApp.RazorAssemblyInfo.cs
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\bin\Debug\net10.0\appsettings.json
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\bin\Debug\net10.0\RideSharingApp.staticwebassets.runtime.json
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\bin\Debug\net10.0\RideSharingApp.staticwebassets.endpoints.json
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\bin\Debug\net10.0\RideSharingApp.exe
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\bin\Debug\net10.0\RideSharingApp.deps.json
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\bin\Debug\net10.0\RideSharingApp.runtimeconfig.json
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\bin\Debug\net10.0\RideSharingApp.dll
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\bin\Debug\net10.0\RideSharingApp.pdb
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\bin\Debug\net10.0\LinqKit.Core.dll
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\bin\Debug\net10.0\LinqKit.Microsoft.EntityFrameworkCore.dll
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\bin\Debug\net10.0\Microsoft.Bcl.Cryptography.dll
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\bin\Debug\net10.0\Microsoft.Data.SqlClient.dll
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\bin\Debug\net10.0\Microsoft.Data.SqlClient.Extensions.Abstractions.dll
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\bin\Debug\net10.0\Microsoft.Data.SqlClient.Internal.Logging.dll
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\bin\Debug\net10.0\Microsoft.SqlServer.Server.dll
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\bin\Debug\net10.0\System.Configuration.ConfigurationManager.dll
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\bin\Debug\net10.0\System.Data.SqlClient.dll
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\bin\Debug\net10.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\bin\Debug\net10.0\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\bin\Debug\net10.0\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\bin\Debug\net10.0\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\bin\Debug\net10.0\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\bin\Debug\net10.0\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\bin\Debug\net10.0\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\bin\Debug\net10.0\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\bin\Debug\net10.0\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\bin\Debug\net10.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\bin\Debug\net10.0\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\bin\Debug\net10.0\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\bin\Debug\net10.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\bin\Debug\net10.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\bin\Debug\net10.0\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\bin\Debug\net10.0\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\bin\Debug\net10.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\bin\Debug\net10.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\bin\Debug\net10.0\runtimes\win-arm64\native\sni.dll
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\bin\Debug\net10.0\runtimes\win-x64\native\sni.dll
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\bin\Debug\net10.0\runtimes\win-x86\native\sni.dll
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\bin\Debug\net10.0\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\bin\Debug\net10.0\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\scopedcss\bundle\RideSharingApp.styles.css
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\scopedcss\projectbundle\RideSharingApp.bundle.scp.css
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\w9qs4dommf-{0}-b9sayid5wm-b9sayid5wm.gz
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\tvira9nm2l-{0}-61n19gt1b8-61n19gt1b8.gz
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\187nr87b4x-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\hit3z7wshn-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\27atb2fgkd-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\t3e2dnucwt-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\ut2efhbx63-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\tgm1w1rmk5-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\zz3ayxr44d-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\yc0oj9qnwb-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\yaty4xdjz2-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\zqgw4nwmvk-{0}-ub07r2b239-ub07r2b239.gz
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\q3pjy1x88d-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\yjtwaz8mqn-{0}-b7pk76d08c-b7pk76d08c.gz
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\zv72xm7jsk-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\yrc4ek4cj3-{0}-rzd6atqjts-rzd6atqjts.gz
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\htu3lfslz6-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\jv8t4dx9nn-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\h54orhz5qd-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\1ueqkg5m6g-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\vy4gw90mr9-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\btq1f8wtxa-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\cekbndb1ly-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\nf0wgld9rp-{0}-tdbxkamptv-tdbxkamptv.gz
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\xz5rzur5ml-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\0mzy8zmin7-{0}-06098lyss8-06098lyss8.gz
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\u4iprscg3x-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\aw9c0oomnp-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\vjcz2vxxol-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\zrd7m8xwl8-{0}-46ein0sx1k-46ein0sx1k.gz
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\hwcvc4f5jr-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\xiqtis5tnu-{0}-37tfw0ft22-37tfw0ft22.gz
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\y8lx8o6wd5-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\h9jw42rbhc-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\fyc9sr7vvy-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\10wl171u31-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\d3yl5xsqw4-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\4f2m0r7ohx-{0}-493y06b0oq-493y06b0oq.gz
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\o7we6m3xud-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\pr39kugkk1-{0}-vr1egmr9el-vr1egmr9el.gz
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\orga9qmody-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\bmfd8qo3wr-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\rxcp1adjg2-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\deaz615p3o-{0}-notf2xhcfb-notf2xhcfb.gz
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\ujaf0at039-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\z6owwkxvg8-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\z7i8jojst5-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\ubcrbrd81w-{0}-47otxtyo56-47otxtyo56.gz
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\jgdej8bdd4-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\x3urfocx2v-{0}-356vix0kms-356vix0kms.gz
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\tv08qgigdg-{0}-83jwlth58m-83jwlth58m.gz
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\li2wlwby6b-{0}-mrlpezrjn3-mrlpezrjn3.gz
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\xlkwv7toh3-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\rqwrvpqp8j-{0}-ag7o75518u-ag7o75518u.gz
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\liga04p94o-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\wiff0xoql7-{0}-0i3buxo5is-0i3buxo5is.gz
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\c9g9ue5by5-{0}-o1o13a6vjx-o1o13a6vjx.gz
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\rcptyq5il6-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\4n06onn69c-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\oh5nn2d3n3-{0}-muycvpuwrr-muycvpuwrr.gz
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\tew0k2piti-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\pzga9tk075-{0}-mlv21k5csn-mlv21k5csn.gz
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\lwooeeqmwf-{0}-4wkpcz75yd-4wkpcz75yd.gz
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\1eovzke958-{0}-4wkpcz75yd-4wkpcz75yd.gz
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\RideShar.C2FC8FF2.Up2Date
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\RideSharingApp.dll
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\refint\RideSharingApp.dll
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\RideSharingApp.pdb
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\RideSharingApp.genruntimeconfig.cache
+C:\Users\HC\Desktop\WE-Tasks\RideSharingApp\RideSharingApp\obj\Debug\net10.0\ref\RideSharingApp.dll
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\bin\Debug\net10.0\RideSharingApp.exe
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\bin\Debug\net10.0\RideSharingApp.dll
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\bin\Debug\net10.0\RideSharingApp.pdb
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\bin\Debug\net10.0\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\bin\Debug\net10.0\appsettings.json
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\bin\Debug\net10.0\RideSharingApp.staticwebassets.runtime.json
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\bin\Debug\net10.0\RideSharingApp.staticwebassets.endpoints.json
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\bin\Debug\net10.0\RideSharingApp.deps.json
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\bin\Debug\net10.0\RideSharingApp.runtimeconfig.json
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\bin\Debug\net10.0\LinqKit.Core.dll
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\bin\Debug\net10.0\LinqKit.Microsoft.EntityFrameworkCore.dll
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\bin\Debug\net10.0\Microsoft.Bcl.Cryptography.dll
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\bin\Debug\net10.0\Microsoft.Data.SqlClient.dll
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\bin\Debug\net10.0\Microsoft.Data.SqlClient.Extensions.Abstractions.dll
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\bin\Debug\net10.0\Microsoft.Data.SqlClient.Internal.Logging.dll
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\bin\Debug\net10.0\Microsoft.SqlServer.Server.dll
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\bin\Debug\net10.0\System.Configuration.ConfigurationManager.dll
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\bin\Debug\net10.0\System.Data.SqlClient.dll
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\bin\Debug\net10.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\bin\Debug\net10.0\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\bin\Debug\net10.0\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\bin\Debug\net10.0\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\bin\Debug\net10.0\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\bin\Debug\net10.0\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\bin\Debug\net10.0\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\bin\Debug\net10.0\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\bin\Debug\net10.0\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\bin\Debug\net10.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\bin\Debug\net10.0\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\bin\Debug\net10.0\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\bin\Debug\net10.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\bin\Debug\net10.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\bin\Debug\net10.0\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\bin\Debug\net10.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\bin\Debug\net10.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\bin\Debug\net10.0\runtimes\win-arm64\native\sni.dll
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\bin\Debug\net10.0\runtimes\win-x64\native\sni.dll
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\bin\Debug\net10.0\runtimes\win-x86\native\sni.dll
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\bin\Debug\net10.0\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\bin\Debug\net10.0\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\RideSharingApp.csproj.AssemblyReference.cache
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\RideSharingApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\RideSharingApp.AssemblyInfoInputs.cache
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\RideSharingApp.AssemblyInfo.cs
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\RideSharingApp.csproj.CoreCompileInputs.cache
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\RideSharingApp.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\RideSharingApp.RazorAssemblyInfo.cache
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\RideSharingApp.RazorAssemblyInfo.cs
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\scopedcss\bundle\RideSharingApp.styles.css
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\scopedcss\projectbundle\RideSharingApp.bundle.scp.css
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\w9qs4dommf-{0}-b9sayid5wm-b9sayid5wm.gz
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\tvira9nm2l-{0}-61n19gt1b8-61n19gt1b8.gz
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\187nr87b4x-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\hit3z7wshn-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\27atb2fgkd-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\t3e2dnucwt-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\ut2efhbx63-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\tgm1w1rmk5-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\zz3ayxr44d-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\yc0oj9qnwb-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\yaty4xdjz2-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\zqgw4nwmvk-{0}-ub07r2b239-ub07r2b239.gz
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\q3pjy1x88d-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\yjtwaz8mqn-{0}-b7pk76d08c-b7pk76d08c.gz
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\zv72xm7jsk-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\yrc4ek4cj3-{0}-rzd6atqjts-rzd6atqjts.gz
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\htu3lfslz6-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\jv8t4dx9nn-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\h54orhz5qd-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\1ueqkg5m6g-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\vy4gw90mr9-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\btq1f8wtxa-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\cekbndb1ly-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\nf0wgld9rp-{0}-tdbxkamptv-tdbxkamptv.gz
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\xz5rzur5ml-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\0mzy8zmin7-{0}-06098lyss8-06098lyss8.gz
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\u4iprscg3x-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\aw9c0oomnp-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\vjcz2vxxol-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\zrd7m8xwl8-{0}-46ein0sx1k-46ein0sx1k.gz
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\hwcvc4f5jr-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\xiqtis5tnu-{0}-37tfw0ft22-37tfw0ft22.gz
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\y8lx8o6wd5-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\h9jw42rbhc-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\fyc9sr7vvy-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\10wl171u31-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\d3yl5xsqw4-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\4f2m0r7ohx-{0}-493y06b0oq-493y06b0oq.gz
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\o7we6m3xud-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\pr39kugkk1-{0}-vr1egmr9el-vr1egmr9el.gz
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\orga9qmody-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\bmfd8qo3wr-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\rxcp1adjg2-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\deaz615p3o-{0}-notf2xhcfb-notf2xhcfb.gz
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\ujaf0at039-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\z6owwkxvg8-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\z7i8jojst5-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\ubcrbrd81w-{0}-47otxtyo56-47otxtyo56.gz
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\jgdej8bdd4-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\x3urfocx2v-{0}-356vix0kms-356vix0kms.gz
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\tv08qgigdg-{0}-83jwlth58m-83jwlth58m.gz
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\li2wlwby6b-{0}-mrlpezrjn3-mrlpezrjn3.gz
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\xlkwv7toh3-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\rqwrvpqp8j-{0}-ag7o75518u-ag7o75518u.gz
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\liga04p94o-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\wiff0xoql7-{0}-0i3buxo5is-0i3buxo5is.gz
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\c9g9ue5by5-{0}-o1o13a6vjx-o1o13a6vjx.gz
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\rcptyq5il6-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\4n06onn69c-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\oh5nn2d3n3-{0}-muycvpuwrr-muycvpuwrr.gz
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\tew0k2piti-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\pzga9tk075-{0}-mlv21k5csn-mlv21k5csn.gz
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\lwooeeqmwf-{0}-4wkpcz75yd-4wkpcz75yd.gz
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\1eovzke958-{0}-4wkpcz75yd-4wkpcz75yd.gz
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\RideShar.C2FC8FF2.Up2Date
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\RideSharingApp.dll
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\refint\RideSharingApp.dll
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\RideSharingApp.pdb
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\RideSharingApp.genruntimeconfig.cache
+C:\Users\HC\Desktop\RideSharingApp\RideSharingApp\obj\Debug\net10.0\ref\RideSharingApp.dll
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\bin\Debug\net10.0\appsettings.json
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\bin\Debug\net10.0\RideSharingApp.staticwebassets.runtime.json
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\bin\Debug\net10.0\RideSharingApp.staticwebassets.endpoints.json
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\bin\Debug\net10.0\RideSharingApp.exe
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\bin\Debug\net10.0\RideSharingApp.deps.json
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\bin\Debug\net10.0\RideSharingApp.runtimeconfig.json
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\bin\Debug\net10.0\RideSharingApp.dll
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\bin\Debug\net10.0\RideSharingApp.pdb
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\bin\Debug\net10.0\LinqKit.Core.dll
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\bin\Debug\net10.0\LinqKit.Microsoft.EntityFrameworkCore.dll
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\bin\Debug\net10.0\Microsoft.Bcl.Cryptography.dll
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\bin\Debug\net10.0\Microsoft.Data.SqlClient.dll
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\bin\Debug\net10.0\Microsoft.Data.SqlClient.Extensions.Abstractions.dll
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\bin\Debug\net10.0\Microsoft.Data.SqlClient.Internal.Logging.dll
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\bin\Debug\net10.0\Microsoft.SqlServer.Server.dll
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\bin\Debug\net10.0\System.Configuration.ConfigurationManager.dll
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\bin\Debug\net10.0\System.Data.SqlClient.dll
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\bin\Debug\net10.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\bin\Debug\net10.0\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\bin\Debug\net10.0\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\bin\Debug\net10.0\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\bin\Debug\net10.0\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\bin\Debug\net10.0\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\bin\Debug\net10.0\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\bin\Debug\net10.0\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\bin\Debug\net10.0\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\bin\Debug\net10.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\bin\Debug\net10.0\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\bin\Debug\net10.0\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\bin\Debug\net10.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\bin\Debug\net10.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\bin\Debug\net10.0\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\bin\Debug\net10.0\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\bin\Debug\net10.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\bin\Debug\net10.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\bin\Debug\net10.0\runtimes\win-arm64\native\sni.dll
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\bin\Debug\net10.0\runtimes\win-x64\native\sni.dll
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\bin\Debug\net10.0\runtimes\win-x86\native\sni.dll
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\bin\Debug\net10.0\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\bin\Debug\net10.0\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\RideSharingApp.csproj.AssemblyReference.cache
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\RideSharingApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\RideSharingApp.AssemblyInfoInputs.cache
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\RideSharingApp.AssemblyInfo.cs
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\RideSharingApp.csproj.CoreCompileInputs.cache
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\RideSharingApp.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\RideSharingApp.RazorAssemblyInfo.cache
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\RideSharingApp.RazorAssemblyInfo.cs
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\scopedcss\bundle\RideSharingApp.styles.css
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\scopedcss\projectbundle\RideSharingApp.bundle.scp.css
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\w9qs4dommf-{0}-b9sayid5wm-b9sayid5wm.gz
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\tvira9nm2l-{0}-61n19gt1b8-61n19gt1b8.gz
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\187nr87b4x-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\hit3z7wshn-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\27atb2fgkd-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\t3e2dnucwt-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\ut2efhbx63-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\tgm1w1rmk5-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\zz3ayxr44d-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\yc0oj9qnwb-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\yaty4xdjz2-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\zqgw4nwmvk-{0}-ub07r2b239-ub07r2b239.gz
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\q3pjy1x88d-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\yjtwaz8mqn-{0}-b7pk76d08c-b7pk76d08c.gz
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\zv72xm7jsk-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\yrc4ek4cj3-{0}-rzd6atqjts-rzd6atqjts.gz
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\htu3lfslz6-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\jv8t4dx9nn-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\h54orhz5qd-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\1ueqkg5m6g-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\vy4gw90mr9-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\btq1f8wtxa-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\cekbndb1ly-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\nf0wgld9rp-{0}-tdbxkamptv-tdbxkamptv.gz
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\xz5rzur5ml-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\0mzy8zmin7-{0}-06098lyss8-06098lyss8.gz
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\u4iprscg3x-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\aw9c0oomnp-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\vjcz2vxxol-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\zrd7m8xwl8-{0}-46ein0sx1k-46ein0sx1k.gz
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\hwcvc4f5jr-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\xiqtis5tnu-{0}-37tfw0ft22-37tfw0ft22.gz
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\y8lx8o6wd5-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\h9jw42rbhc-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\fyc9sr7vvy-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\10wl171u31-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\d3yl5xsqw4-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\4f2m0r7ohx-{0}-493y06b0oq-493y06b0oq.gz
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\o7we6m3xud-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\pr39kugkk1-{0}-vr1egmr9el-vr1egmr9el.gz
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\orga9qmody-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\bmfd8qo3wr-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\rxcp1adjg2-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\deaz615p3o-{0}-notf2xhcfb-notf2xhcfb.gz
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\ujaf0at039-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\z6owwkxvg8-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\z7i8jojst5-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\ubcrbrd81w-{0}-47otxtyo56-47otxtyo56.gz
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\jgdej8bdd4-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\x3urfocx2v-{0}-356vix0kms-356vix0kms.gz
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\tv08qgigdg-{0}-83jwlth58m-83jwlth58m.gz
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\li2wlwby6b-{0}-mrlpezrjn3-mrlpezrjn3.gz
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\xlkwv7toh3-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\rqwrvpqp8j-{0}-ag7o75518u-ag7o75518u.gz
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\liga04p94o-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\wiff0xoql7-{0}-0i3buxo5is-0i3buxo5is.gz
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\c9g9ue5by5-{0}-o1o13a6vjx-o1o13a6vjx.gz
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\rcptyq5il6-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\4n06onn69c-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\oh5nn2d3n3-{0}-muycvpuwrr-muycvpuwrr.gz
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\tew0k2piti-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\pzga9tk075-{0}-mlv21k5csn-mlv21k5csn.gz
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\lwooeeqmwf-{0}-4wkpcz75yd-4wkpcz75yd.gz
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\1eovzke958-{0}-4wkpcz75yd-4wkpcz75yd.gz
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\RideShar.C2FC8FF2.Up2Date
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\RideSharingApp.dll
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\refint\RideSharingApp.dll
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\RideSharingApp.pdb
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\RideSharingApp.genruntimeconfig.cache
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\ref\RideSharingApp.dll
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\3e9wpn5q1s-{0}-leh8dp74xl-leh8dp74xl.gz
+C:\Users\HC\Desktop\PDC Project\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\asuqsw12e3-{0}-kwgil4muy3-kwgil4muy3.gz
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\bin\Debug\net10.0\appsettings.json
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\bin\Debug\net10.0\RideSharingApp.staticwebassets.runtime.json
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\bin\Debug\net10.0\RideSharingApp.staticwebassets.endpoints.json
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\bin\Debug\net10.0\RideSharingApp.exe
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\bin\Debug\net10.0\RideSharingApp.deps.json
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\bin\Debug\net10.0\RideSharingApp.runtimeconfig.json
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\bin\Debug\net10.0\RideSharingApp.dll
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\bin\Debug\net10.0\RideSharingApp.pdb
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\bin\Debug\net10.0\LinqKit.Core.dll
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\bin\Debug\net10.0\LinqKit.Microsoft.EntityFrameworkCore.dll
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\bin\Debug\net10.0\Microsoft.Bcl.Cryptography.dll
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\bin\Debug\net10.0\Microsoft.Data.SqlClient.dll
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\bin\Debug\net10.0\Microsoft.Data.SqlClient.Extensions.Abstractions.dll
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\bin\Debug\net10.0\Microsoft.Data.SqlClient.Internal.Logging.dll
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\bin\Debug\net10.0\Microsoft.SqlServer.Server.dll
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\bin\Debug\net10.0\System.Configuration.ConfigurationManager.dll
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\bin\Debug\net10.0\System.Data.SqlClient.dll
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\bin\Debug\net10.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\bin\Debug\net10.0\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\bin\Debug\net10.0\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\bin\Debug\net10.0\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\bin\Debug\net10.0\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\bin\Debug\net10.0\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\bin\Debug\net10.0\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\bin\Debug\net10.0\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\bin\Debug\net10.0\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\bin\Debug\net10.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\bin\Debug\net10.0\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\bin\Debug\net10.0\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\bin\Debug\net10.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\bin\Debug\net10.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\bin\Debug\net10.0\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\bin\Debug\net10.0\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\bin\Debug\net10.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\bin\Debug\net10.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\bin\Debug\net10.0\runtimes\win-arm64\native\sni.dll
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\bin\Debug\net10.0\runtimes\win-x64\native\sni.dll
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\bin\Debug\net10.0\runtimes\win-x86\native\sni.dll
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\bin\Debug\net10.0\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\bin\Debug\net10.0\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\RideSharingApp.csproj.AssemblyReference.cache
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\RideSharingApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\RideSharingApp.AssemblyInfoInputs.cache
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\RideSharingApp.AssemblyInfo.cs
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\RideSharingApp.csproj.CoreCompileInputs.cache
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\RideSharingApp.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\RideSharingApp.RazorAssemblyInfo.cache
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\RideSharingApp.RazorAssemblyInfo.cs
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\RideSharingApp.sourcelink.json
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\scopedcss\bundle\RideSharingApp.styles.css
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\scopedcss\projectbundle\RideSharingApp.bundle.scp.css
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\w9qs4dommf-{0}-b9sayid5wm-b9sayid5wm.gz
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\tvira9nm2l-{0}-61n19gt1b8-61n19gt1b8.gz
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\3e9wpn5q1s-{0}-leh8dp74xl-leh8dp74xl.gz
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\asuqsw12e3-{0}-kwgil4muy3-kwgil4muy3.gz
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\187nr87b4x-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\hit3z7wshn-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\27atb2fgkd-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\t3e2dnucwt-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\ut2efhbx63-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\tgm1w1rmk5-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\zz3ayxr44d-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\yc0oj9qnwb-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\yaty4xdjz2-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\zqgw4nwmvk-{0}-ub07r2b239-ub07r2b239.gz
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\q3pjy1x88d-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\yjtwaz8mqn-{0}-b7pk76d08c-b7pk76d08c.gz
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\zv72xm7jsk-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\yrc4ek4cj3-{0}-rzd6atqjts-rzd6atqjts.gz
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\htu3lfslz6-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\jv8t4dx9nn-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\h54orhz5qd-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\1ueqkg5m6g-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\vy4gw90mr9-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\btq1f8wtxa-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\cekbndb1ly-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\nf0wgld9rp-{0}-tdbxkamptv-tdbxkamptv.gz
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\xz5rzur5ml-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\0mzy8zmin7-{0}-06098lyss8-06098lyss8.gz
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\u4iprscg3x-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\aw9c0oomnp-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\vjcz2vxxol-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\zrd7m8xwl8-{0}-46ein0sx1k-46ein0sx1k.gz
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\hwcvc4f5jr-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\xiqtis5tnu-{0}-37tfw0ft22-37tfw0ft22.gz
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\y8lx8o6wd5-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\h9jw42rbhc-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\fyc9sr7vvy-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\10wl171u31-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\d3yl5xsqw4-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\4f2m0r7ohx-{0}-493y06b0oq-493y06b0oq.gz
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\o7we6m3xud-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\pr39kugkk1-{0}-vr1egmr9el-vr1egmr9el.gz
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\orga9qmody-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\bmfd8qo3wr-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\rxcp1adjg2-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\deaz615p3o-{0}-notf2xhcfb-notf2xhcfb.gz
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\ujaf0at039-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\z6owwkxvg8-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\z7i8jojst5-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\ubcrbrd81w-{0}-47otxtyo56-47otxtyo56.gz
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\jgdej8bdd4-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\x3urfocx2v-{0}-356vix0kms-356vix0kms.gz
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\tv08qgigdg-{0}-83jwlth58m-83jwlth58m.gz
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\li2wlwby6b-{0}-mrlpezrjn3-mrlpezrjn3.gz
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\xlkwv7toh3-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\rqwrvpqp8j-{0}-ag7o75518u-ag7o75518u.gz
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\liga04p94o-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\wiff0xoql7-{0}-0i3buxo5is-0i3buxo5is.gz
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\c9g9ue5by5-{0}-o1o13a6vjx-o1o13a6vjx.gz
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\rcptyq5il6-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\4n06onn69c-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\oh5nn2d3n3-{0}-muycvpuwrr-muycvpuwrr.gz
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\tew0k2piti-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\pzga9tk075-{0}-mlv21k5csn-mlv21k5csn.gz
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\lwooeeqmwf-{0}-4wkpcz75yd-4wkpcz75yd.gz
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\compressed\1eovzke958-{0}-4wkpcz75yd-4wkpcz75yd.gz
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\RideShar.C2FC8FF2.Up2Date
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\RideSharingApp.dll
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\refint\RideSharingApp.dll
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\RideSharingApp.pdb
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\RideSharingApp.genruntimeconfig.cache
+C:\Users\HC\Desktop\Ride Sharing Web\RideSharingApp\RideSharingApp\obj\Debug\net10.0\ref\RideSharingApp.dll
